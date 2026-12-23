@@ -128,10 +128,59 @@ svg {
 }
 h2 svg { width: 17px; height: 17px; color: var(--soft); }
 
+/* CV page */
+h3 { margin: 0; font-size: inherit; font-weight: 600; }
+.cv header + .row { margin-top: 28px; }
+.cv header .soft { margin-top: 6px; }
+.cv h2 { align-items: flex-start; }
+.cv h2 svg { margin-top: 5px; }
+.cv article + article { margin-top: 24px; }
+.cv article p { margin: 0; }
+.cv article ul { margin-top: 6px; }
+.cv li { position: relative; padding-left: 16px; }
+.cv li + li { margin-top: 6px; }
+.cv li::before {
+  content: '';
+  position: absolute;
+  left: 1px;
+  top: 0.72em;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--soft);
+}
+.print-only { display: none; }
+
 @media (max-width: 640px) {
   .row { grid-template-columns: minmax(0, 1fr); }
 }
 
+/* Five links do not fit on one phone line: two tidy rows instead */
+@media (max-width: 460px) {
+  header.row nav { display: grid; grid-template-columns: repeat(3, max-content); gap: 0 24px; }
+}
+
+/* Printing, which also makes the CV PDF: one A4 page, always light */
+@page { size: A4; margin: 15mm 17mm; }
+
 @media print {
-  body { padding: 0; }
+  :root {
+    color-scheme: light;
+    --bg: #ffffff;
+    --ink: #16211f;
+    --soft: #5a6765;
+    --link: #0b5563;
+    --line: #d9e0df;
+  }
+  body { padding: 0; font-size: 10.5pt; line-height: 1.45; }
+  main { max-width: none; }
+  .cv nav { display: none; }
+  .cv h2 svg { margin-top: 1px; }
+  .cv .print-only { display: block; margin-top: 4px; }
+  .cv .row { grid-template-columns: 124px minmax(0, 1fr); gap: 0 28px; margin-top: 18px; padding-top: 14px; }
+  .cv article { break-inside: avoid; }
+  .cv article + article { margin-top: 13px; }
+  .cv article ul { margin-top: 3px; }
+  .cv li + li { margin-top: 3px; }
+  .cv a { text-decoration: none; }
 }
