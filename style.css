@@ -161,7 +161,7 @@ h3 { margin: 0; font-size: inherit; font-weight: 600; }
 }
 
 /* Printing, which also makes the CV PDF: one A4 page, always light */
-@page { size: A4; margin: 15mm 17mm; }
+@page { size: A4; margin: 13mm 17mm; }
 
 @media print {
   :root {
@@ -172,7 +172,7 @@ h3 { margin: 0; font-size: inherit; font-weight: 600; }
     --link: #0b5563;
     --line: #d9e0df;
   }
-  body { padding: 0; font-size: 10.5pt; line-height: 1.45; }
+  body { padding: 0; font-size: 10.25pt; line-height: 1.42; }
   main { max-width: none; }
   .cv nav { display: none; }
   .cv h2 svg { margin-top: 1px; }
