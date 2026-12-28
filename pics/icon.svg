@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>mp</title>
+  <rect width="64" height="64" rx="12" fill="#0b5563"/>
+  <g fill="none" stroke="#fff" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 36V18M9 25a7 7 0 0 1 14 0v11M23 25a7 7 0 0 1 14 0v21"/><circle cx="46" cy="27" r="9"/></g>
+</svg>
