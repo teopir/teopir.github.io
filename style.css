@@ -36,15 +36,16 @@ body {
   padding: clamp(36px, 7vw, 88px) 24px clamp(48px, 7vw, 96px);
   background: var(--bg);
   color: var(--ink);
-  font: 17px/1.6 'IBM Plex Sans', 'Segoe UI', system-ui, sans-serif;
+  /* Text is sized in rem, so it follows the visitor's own text size setting */
+  font: 1.0625rem/1.6 'IBM Plex Sans', 'Segoe UI', system-ui, sans-serif;
 }
 
-main { max-width: 760px; margin: 0 auto; }
+main { max-width: 47.5rem; margin: 0 auto; }
 
 /* Each block: a narrow label column and a text column, stacked on phones */
 .row {
   display: grid;
-  grid-template-columns: 144px minmax(0, 1fr);
+  grid-template-columns: 9rem minmax(0, 1fr);
   gap: 18px 40px;
 }
 
@@ -65,7 +66,7 @@ main { max-width: 760px; margin: 0 auto; }
 
 h1 {
   margin: 0;
-  font-size: 32px;
+  font-size: 2rem;
   line-height: 1.15;
   font-weight: 600;
   letter-spacing: -0.015em;
@@ -88,14 +89,14 @@ p, li { text-wrap: pretty; }
 ul { margin: 0; padding: 0; list-style: none; }
 li + li { margin-top: 18px; }
 
-.news li { display: flex; gap: 16px; }
+.news li { display: flex; flex-wrap: wrap; gap: 0 16px; }
 .news li + li { margin-top: 12px; }
-.news span { flex: 0 0 80px; color: var(--soft); }
-.news div { flex: 1; min-width: 0; }
+.news span { flex: 0 0 5rem; color: var(--soft); }
+.news div { flex: 1 1 10.5rem; min-width: 0; }
 
 .title { margin-right: 8px; font-weight: 500; }
 .soft, small { color: var(--soft); }
-small { font-size: 15px; white-space: nowrap; }
+small { display: inline-block; font-size: 0.9375rem; }
 
 a {
   color: var(--link);
@@ -119,27 +120,27 @@ nav a {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  min-height: 40px;
-  font-size: 16px;
+  min-height: 2.5rem;
+  font-size: 1rem;
   text-decoration: none;
 }
 nav a:hover { text-decoration: underline; }
 
 svg {
   flex: none;
-  width: 16px;
-  height: 16px;
+  width: 1rem;
+  height: 1rem;
   fill: none;
   stroke: currentColor;
   stroke-width: 1.75;
   stroke-linecap: round;
   stroke-linejoin: round;
 }
-h2 svg { width: 17px; height: 17px; color: var(--soft); }
+h2 svg { width: 1.0625rem; height: 1.0625rem; color: var(--soft); }
 
 .content > p:first-child { margin-top: 0; }
 
-footer { margin-top: 48px; font-size: 15px; }
+footer { margin-top: 48px; font-size: 0.9375rem; }
 footer a { color: var(--soft); }
 
 /* CV page */
@@ -147,7 +148,7 @@ h3 { margin: 0; font-size: inherit; font-weight: 600; }
 .cv header + .row { margin-top: 28px; }
 .cv header .soft { margin-top: 6px; }
 .cv h2 { align-items: flex-start; }
-.cv h2 svg { margin-top: 5px; }
+.cv h2 svg { margin-top: 0.3125rem; }
 .cv article + article { margin-top: 24px; }
 .cv article p { margin: 0; }
 .cv article ul { margin-top: 6px; }
@@ -165,12 +166,12 @@ h3 { margin: 0; font-size: inherit; font-weight: 600; }
 }
 .print-only { display: none; }
 
-@media (max-width: 640px) {
+@media (max-width: 40em) {
   .row { grid-template-columns: minmax(0, 1fr); }
 }
 
 /* On very narrow phones the four links do not fit on one line: two tidy rows instead */
-@media (max-width: 350px) {
+@media (min-width: 14em) and (max-width: 21.875em) {
   header.row nav { display: grid; grid-template-columns: repeat(2, max-content); gap: 0 24px; }
 }
 
