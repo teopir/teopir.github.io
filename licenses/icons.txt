@@ -2,7 +2,7 @@ The icons on this site come from two open-source sets.
 
 
 Feather (https://feathericons.com)
-Icons: book-open, briefcase, download, file-text, github, home, layers, linkedin, mail
+Icons: book-open, briefcase, download, file-text, home, layers, linkedin, mail
 
 The MIT License (MIT)
 

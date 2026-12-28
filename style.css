@@ -169,9 +169,9 @@ h3 { margin: 0; font-size: inherit; font-weight: 600; }
   .row { grid-template-columns: minmax(0, 1fr); }
 }
 
-/* Five links do not fit on one phone line: two tidy rows instead */
-@media (max-width: 460px) {
-  header.row nav { display: grid; grid-template-columns: repeat(3, max-content); gap: 0 24px; }
+/* On very narrow phones the four links do not fit on one line: two tidy rows instead */
+@media (max-width: 350px) {
+  header.row nav { display: grid; grid-template-columns: repeat(2, max-content); gap: 0 24px; }
 }
 
 /* Printing, which also makes the CV PDF: one A4 page, always light */
